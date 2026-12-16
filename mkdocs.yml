@@ -142,6 +142,6 @@ nav:
   - Home: index.md
   - About Me: about/index.md
   - Documentation:
-      - Fab Academy Selection: exoplanet-guide.md
+      - Overview: documentation/index.md
   - Projects:
       - Overview: projects/index.md
