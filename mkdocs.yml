@@ -7,14 +7,13 @@
 #   3. Open http://127.0.0.1:8000
 # ============================================================
 
-site_name: My Documentation Site          # ← Change to your name / project
-site_url: https://yourusername.github.io/yourrepo/  # ← Change: https://<username>.github.io/<repo>/
-site_description: A personal documentation site for showcasing work, learning, and projects.
-site_author: Your Name                    # ← Change to your name
+site_name: Tashi Tshering | Digital Fabrication Portfolio
+site_url: https://tongsi67.github.io/My_Documentation/
+site_description: My personal portfolio showcasing digital fabrication, projects, skills, and learning.
+site_author: Tashi Tshering
 
-repo_url: https://tongsi67.github.io/My_Documentation/  # ← Change to your GitHub repo URL
-repo_name: tongsi67                   # ← Change to username/reponame
-
+repo_url: https://github.com/tongsi67/My_Documentation
+repo_name: tongsi67/My_Documentation
 # ── Theme ────────────────────────────────────────────────────
 theme:
   name: material
