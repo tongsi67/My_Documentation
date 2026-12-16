@@ -1,9 +1,39 @@
-# Welcome!
 
-Hey, welcome to my website!
+# Tashi Tshering
 
-This is basically a place where I keep track of the things I’ve done, the projects I’ve worked on, and some of the things I’ve learned along the way.
+### Digital Fabrication Portfolio
 
-You can look through my experiences and achievements, check out some of my projects, or try out the Panoptes tutorials I’ve put together. I’ll keep adding new stuff as I learn and do more.
+Welcome to my portfolio!
 
-Have a look around!
+I am a student at The Royal Academy with an interest in technology, science, design and hands-on learning. I enjoy exploring new ideas, experimenting with different tools and turning concepts into practical projects.
+
+This website documents my learning journey, projects, experiences and skills. It will continue to grow as I explore new technologies and develop my abilities.
+
+## Explore My Portfolio
+
+### About Me
+Learn more about my background, interests and experiences.
+
+[Explore About Me](about/index.md)
+
+### Documentation
+Explore my learning journey, previous experiences at the Fab Lab and my documentation for the Fab Academy selection process.
+
+[Explore Documentation](exoplanet-guide.md)
+
+### Projects
+A collection of projects I have worked on, including their concepts, design processes, development and outcomes.
+
+[Explore Projects](projects/index.md)
+
+## What I Hope to Explore
+
+- Digital fabrication and 3D modelling
+- Electronics and embedded systems
+- Programming and computational thinking
+- Prototyping and product development
+- Creative problem-solving
+
+---
+
+*This portfolio is a record of what I have learned, what I have created and what I hope to explore next.*
