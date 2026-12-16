@@ -10,7 +10,10 @@ The purpose of this documentation is to present the skills I have developed, the
 ## Documentation
 
 ### 1. Previous Learning at the Fab Lab
+
 A record of the tools, technologies, software and skills I have explored.
+
+[Explore Previous Learning](previous-learning.md)
 
 ### 2. Project Concept
 Introduction to my project, its purpose, inspiration and the problem it aims to address.
