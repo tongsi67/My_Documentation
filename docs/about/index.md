@@ -1,19 +1,18 @@
----
-title: About Me
----
 
 # About Me
 
-![My Profile Picture](../assets/profile.jpg)
+![Tashi Tshering](../assets/profile.jpg)
 
-Hey, I’m Tashi. I’m currently in Grade 10 at The Royal Academy. I’m interested in a bunch of different things, such as maths, science, astronomy, sports, and just learning random things whenever something catches my attention.
+Hey, I'm Tashi Tshering, currently a Grade 10 student at The Royal Academy in Bhutan.
 
-I made this website as a place to put together some of the things I’ve been working on, learning, and doing. It’s kind of a collection of my experiences rather than a super formal portfolio.
+I'm interested in mathematics, science, astronomy, technology and sports. I enjoy exploring new ideas, learning how things work and taking on projects that challenge me to think differently.
 
-I’ve tried quite a few different things over the years, from sports and competitions to projects, science, and random things I’ve gotten curious about. Some worked out, some definitely didn’t, but I’ve learned something from most of them. I thought it would be nice to have all of that in one place instead of having it scattered everywhere.
+Over the years, I've had the opportunity to participate in different activities, competitions and projects. I've been involved in the school's Space and Tech team, worked on projects through TechTrek, and explored areas such as programming, electronics and digital fabrication.
 
-You’ll find my different experiences and achievements here, including projects, competitions, activities, and some of the things I’ve worked on over time. I’ll also be adding a few tutorials for **Panoptes**, especially things I’ve learned while using it and working with citizen science projects.
+I'm particularly interested in learning through experimentation. Whether it's designing something, building a prototype or figuring out why something isn't working, I enjoy the process of trying, making mistakes and improving.
 
-I’ll keep updating this website as I do more things, so it’s probably never going to be completely finished. And honestly, that’s kind of the point.
+This website is where I document that journey. You'll find my projects, learning experiences, achievements and documentation of the things I've explored.
 
-So yeah, have a look around. Hopefully you find something interesting!
+I'll keep updating this portfolio as I learn new skills, take on new challenges and work on more projects.
+
+Thanks for stopping by!
