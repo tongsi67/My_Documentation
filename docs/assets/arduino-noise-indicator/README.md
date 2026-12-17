@@ -1,0 +1,1 @@
+# Arduino Noise Indicator Assets
