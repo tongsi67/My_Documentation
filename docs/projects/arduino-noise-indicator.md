@@ -56,7 +56,15 @@ The project was simulated using Wokwi. This allowed me to test the circuit and o
 
 ## Testing and Results
 
-*Testing observations and results will be documented here.*
+The circuit was tested using the Wokwi simulation platform. By adjusting the potentiometer, I was able to change the analog input values and observe how the LEDs responded.
+
+The results were as expected:
+
+- **Green LED:** Turns on when the input value is 340 or below.
+- **Yellow LED:** Turns on when the input value is between 341 and 680.
+- **Red LED:** Turns on when the input value is above 680.
+
+The simulation successfully demonstrated how the Arduino can use input values and conditional statements to control different outputs.
 
 ## What I Learned
 
