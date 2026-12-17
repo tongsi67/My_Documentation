@@ -33,7 +33,9 @@ It also helped me become more comfortable with learning unfamiliar software, doc
 
 ## Project Documentation
 
-[Add project website link here]
+Visit our original project website for more details:
+
+[Solar Furnace – Pancakes & Syrup](https://sites.google.com/academy.bt/solarfurnace-pancakesandsyrup/home)
 
 ## Gallery
 
