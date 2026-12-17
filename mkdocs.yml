@@ -147,3 +147,4 @@ nav:
   - Projects:
       - Overview: projects/index.md
       - Solar Furnace: projects/solar-furnace.md
+      - Arduino Noise Indicator: projects/arduino-noise-indicator.md
