@@ -37,6 +37,20 @@ Visit our original project website for more details:
 
 [Solar Furnace – Pancakes & Syrup](https://sites.google.com/academy.bt/solarfurnace-pancakesandsyrup/home)
 
-## Gallery
+## Project Gallery
 
-*Photos, designs and other project evidence will be added here.*
+### Team
+
+![Our Team](../assets/solar-furnace/team.jpeg)
+
+### 3D Designing
+
+![3D Design](../assets/solar-furnace/3d-design.png)
+
+### Fabrication Process
+
+![Fabrication](../assets/solar-furnace/fabrication.jpg)
+
+### Gear Design
+
+![Gear Design](../assets/solar-furnace/gear.svg)
