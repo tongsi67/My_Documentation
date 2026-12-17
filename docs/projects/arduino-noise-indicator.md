@@ -6,6 +6,14 @@ The Arduino Noise Indicator is an electronics project designed to indicate diffe
 
 The project uses an Arduino to read an input value and display the corresponding noise level through coloured LEDs.
 
+## Concept and Inspiration
+
+Libraries are places where students go to study, read and concentrate. However, noise from conversations and other activities can sometimes disturb people who are trying to focus.
+
+This inspired me to think of a simple way to make people more aware of the noise levels in the library. My idea was to create a Noise Indicator that uses three coloured LEDs to show whether the surrounding noise level is quiet, moderate or loud.
+
+The aim is to provide a simple visual reminder for people to be mindful of their noise levels and help maintain a better study environment.
+
 ## Project Objectives
 
 - Understand how Arduino reads input values.
