@@ -46,7 +46,7 @@ The circuit consists of an Arduino Uno, a potentiometer and three LEDs.
 
 The Arduino program reads an analog input from the potentiometer through pin A0. Based on the input value, it activates one of three LEDs to indicate the noise level.
 
-The source code is available in the Wokwi project.
+**Source Code:** [View Arduino Code](sketch.ino)
 
 ## Simulation
 
