@@ -36,15 +36,23 @@ Based on the input value, the Arduino activates one of three LEDs:
 
 ## Circuit Design
 
-*Circuit diagram will be added here.*
+The circuit was created using Wokwi, an online electronics simulation platform. I used the Arduino code to generate the circuit and explored how the different components work together.
+
+The circuit consists of an Arduino Uno, a potentiometer and three LEDs.
+
+![Arduino Noise Indicator Circuit](../assets/arduino-noise-indicator/circuit.png)
 
 ## Arduino Programming
 
-*The Arduino source code will be added here.*
+The Arduino program reads an analog input from the potentiometer through pin A0. Based on the input value, it activates one of three LEDs to indicate the noise level.
+
+The source code is available in the Wokwi project.
 
 ## Simulation
 
-*Wokwi simulation link and screenshots will be added here.*
+The project was simulated using Wokwi. This allowed me to test the circuit and observe how the LEDs respond to different input values.
+
+**Wokwi Simulation:** [View Arduino Noise Indicator](https://wokwi.com/projects/483566043436926977)
 
 ## Testing and Results
 
