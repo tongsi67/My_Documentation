@@ -143,5 +143,7 @@ nav:
   - About Me: about/index.md
   - Documentation:
       - Overview: documentation/index.md
+      - Previous Learning: documentation/previous-learning.md
   - Projects:
       - Overview: projects/index.md
+      - Solar Furnace: projects/solar-furnace.md
