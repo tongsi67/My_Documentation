@@ -62,6 +62,16 @@ The circuit consists of an Arduino Uno, a potentiometer and three LEDs.
 
 ![Arduino Noise Indicator Circuit](../assets/arduino-noise-indicator/circuit.png)
 
+## Development Process
+
+I began by writing the Arduino program to define how the three LEDs would respond to different input values.
+
+After preparing the code, I used Wokwi to create the circuit simulation. The circuit included an Arduino Uno, a potentiometer and three LEDs connected to digital pins.
+
+Once the circuit was set up, I ran the simulation and adjusted the potentiometer to test different input values. I observed how the LEDs changed between green, yellow and red depending on the readings.
+
+This process helped me understand how the program, electronic components and input values work together.
+
 ## Arduino Programming
 
 The Arduino program reads an analog input from the potentiometer through pin A0. Based on the input value, it activates one of three LEDs to indicate the noise level.
