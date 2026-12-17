@@ -68,4 +68,12 @@ The simulation successfully demonstrated how the Arduino can use input values an
 
 ## What I Learned
 
-*Learning outcomes and challenges will be added here.*
+Through this project, I learned how to:
+
+- Read analog input values using an Arduino.
+- Control multiple LEDs using digital output pins.
+- Use conditional statements to create different responses based on input values.
+- Design and simulate an electronic circuit using Wokwi.
+- Test a circuit by changing input values and observing its outputs.
+
+This project helped me understand the relationship between inputs, programming logic and outputs in an electronic system. It also gave me more confidence in working with Arduino and electronics.
