@@ -42,6 +42,18 @@ Based on the input value, the Arduino activates one of three LEDs:
 - **Yellow:** Moderate noise
 - **Red:** Loud noise
 
+## Design Approach
+
+I wanted the design to be simple and easy to understand, so I chose three different coloured LEDs to represent different noise levels.
+
+- **Green:** Indicates a quiet environment.
+- **Yellow:** Indicates a moderate noise level.
+- **Red:** Indicates a loud environment.
+
+I chose an Arduino Uno to process the input and control the LEDs. A potentiometer was used to simulate changes in noise levels during testing.
+
+This design allowed me to explore how a simple electronic system can use input values and visual outputs to communicate information.
+
 ## Circuit Design
 
 The circuit was created using Wokwi, an online electronics simulation platform. I used the Arduino code to generate the circuit and explored how the different components work together.
