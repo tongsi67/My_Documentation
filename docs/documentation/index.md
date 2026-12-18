@@ -32,3 +32,13 @@ Final design files, source files and simulation links.
 
 ### 7. References
 External resources, tutorials and learning materials used throughout the process.
+
+
+## Main Project
+
+### Arduino Noise Indicator
+
+My electronics project explores how an Arduino-based system can indicate different noise levels using LEDs. It includes circuit design, programming, simulation and 3D modelling.
+
+[Explore Arduino Noise Indicator](../projects/arduino-noise-indicator.md)
+
