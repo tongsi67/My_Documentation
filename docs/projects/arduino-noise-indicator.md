@@ -135,3 +135,13 @@ Some possible improvements include:
 - Improving the enclosure design for easier assembly and use.
 - Developing a physical prototype of the complete system.
 - Testing the system in a real library environment.
+
+
+## References and Learning Resources
+
+The following platforms were used during the development and simulation of this project:
+
+- [Wokwi](https://wokwi.com/) – Used to design and simulate the Arduino circuit.
+- [Tinkercad](https://www.tinkercad.com/) – Used for 3D modelling of the enclosure.
+
+**Project Simulation:** [Arduino Noise Indicator – Wokwi](https://wokwi.com/projects/483566043436926977)
