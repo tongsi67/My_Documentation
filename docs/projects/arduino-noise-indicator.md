@@ -62,6 +62,22 @@ The circuit consists of an Arduino Uno, a potentiometer and three LEDs.
 
 ![Arduino Noise Indicator Circuit](../assets/arduino-noise-indicator/circuit.png)
 
+
+## 3D Design and Modelling
+
+A 3D model of the enclosure was designed using Tinkercad. The design provides a housing for the electronic components and three LED indicators, making the project suitable for use in a library environment.
+
+### 3D Model Views
+
+![3D Model View 1](../assets/arduino-noise-indicator/3d-pic(1).png.png)
+
+![3D Model View 2](../assets/arduino-noise-indicator/3d-pic(2).png.png)
+
+![3D Model View 3](../assets/arduino-noise-indicator/3d-pic(3).png.png)
+
+![3D Model View 4](../assets/arduino-noise-indicator/3d-pic(4).png.png)
+
+
 ## Development Process
 
 I began by writing the Arduino program to define how the three LEDs would respond to different input values.
