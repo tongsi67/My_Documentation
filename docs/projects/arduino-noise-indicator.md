@@ -67,6 +67,14 @@ The circuit consists of an Arduino Uno, a potentiometer and three LEDs.
 
 A 3D model of the enclosure was designed using Tinkercad. The design provides a housing for the electronic components and three LED indicators, making the project suitable for use in a library environment.
 
+
+## 3D Design File
+
+The 3D model of the enclosure was created using Tinkercad.
+
+**Tinkercad Project:** [View 3D Design](https://www.tinkercad.com/things/3VljPNivwrb-smooth-fyyran)
+
+
 ### 3D Model Views
 
 ![3D Model View 1](../assets/arduino-noise-indicator/3d-pic(1).png.png)
