@@ -123,3 +123,15 @@ Through this project, I learned how to:
 - Test a circuit by changing input values and observing its outputs.
 
 This project helped me understand the relationship between inputs, programming logic and outputs in an electronic system. It also gave me more confidence in working with Arduino and electronics.
+
+
+## Limitations and Future Improvements
+
+The current project uses a potentiometer to simulate different noise levels rather than measuring actual sound.
+
+Some possible improvements include:
+
+- Adding a sound sensor to detect actual noise levels.
+- Improving the enclosure design for easier assembly and use.
+- Developing a physical prototype of the complete system.
+- Testing the system in a real library environment.
